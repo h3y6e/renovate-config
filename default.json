@@ -25,6 +25,11 @@
       "matchDatasources": ["conda"],
       "registryUrls": ["https://api.anaconda.org/package/conda-forge"],
       "versioning": "loose"
+    },
+    {
+      "matchManagers": ["gomod"],
+      "matchDepTypes": ["indirect"],
+      "enabled": true
     }
   ]
 }
